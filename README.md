@@ -37,6 +37,19 @@ See [Prototype Scope](docs/project-overview/PROTOTYPE_SCOPE.md), the [Game Desig
 - [Development](docs/development/)
 - [Community](docs/community/)
 
+## Local development
+
+Requirements, clone instructions, commands, and editor guidance are documented in [Local Development Setup](docs/development/LOCAL_SETUP.md) and [Visual Studio Code](docs/development/VS_CODE.md).
+
+Quick start:
+
+```bash
+git clone https://github.com/thatonecoder-web/ultima-aetas.git
+cd ultima-aetas
+npm install
+npm run dev
+```
+
 ## Development status
 The project is currently preparing for its first browser implementation. A feature is not considered implemented until it exists in the repository and has been tested. Long-term concepts are not promises of inclusion in the first prototype.
 
