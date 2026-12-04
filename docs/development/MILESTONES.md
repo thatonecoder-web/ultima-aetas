@@ -1,21 +1,33 @@
-## Milestone 001: Project Overview
-**Version:** Pre-Alpha v0.0.1  
-**Date:** November 24, 2026  
+# Development Milestones
+
+Milestones are completed through verifiable repository changes and working demonstrations. Add dates only when work is actually completed.
+
+## 001 — Project Overview
 **Status:** Completed
-
-### Completed
-- Created the project vision.
+- Created project vision.
 - Started the Game Design Document.
-- Established development principles.
-- Defined the game's core direction and gameplay philosophy.
-- Outlined the initial technical direction.
+- Established development principles and initial technical direction.
 
-### Files
-- `VISION.md`
-- `GAME_DESIGN_DOCUMENT.md`
-- `DEVELOPMENT_PRINCIPLES.md`
+## 002 — Documentation Baseline
+**Status:** In progress
+Deliverables: prototype scope, architecture and stack, performance and save guidance, gameplay and narrative frameworks, world-lore templates, roadmap, testing, and community policies.
 
-### Next Milestone
-**Milestone 002: World & Lore**
+Completion gate: documents are populated, cross-links resolve, open canon is labelled, and consistency review is recorded.
 
-Starting work on the world's history, countries, factions, politics, and outbreak lore.
+## 003 — Browser Project Scaffold
+**Status:** Not started
+Deliverables: Vite and TypeScript project, working scripts, Canvas entry point, source structure, type checking, and automated test setup.
+
+Completion gate: clean install can start the development server, pass type checking and tests, and produce a production build.
+
+## 004 — First Playable Loop
+**Status:** Not started
+Deliverables: movement, camera, test map, collision, one interaction, HUD, day/night presentation, and local save/load.
+
+Completion gate: prototype scope can be demonstrated in a clean browser session.
+
+## 005 — Prototype Review
+**Status:** Not started
+Evaluate stability, performance, usability, architecture, and the next vertical slice.
+
+Add milestone history only after completion. Link commits and build artifacts where available.

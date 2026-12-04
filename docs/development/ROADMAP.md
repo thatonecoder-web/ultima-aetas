@@ -1,75 +1,47 @@
-# ULTIMA AETAS Roadmap
+# ULTIMA AETAS Development Roadmap
+**Current phase:** Pre-production and prototype preparation.  
+**Next implementation target:** First browser prototype.
 
-**Current Version:** Pre-Alpha v0.0.1  
-**Goal:** Alpha v0.1.0
+## Phase 0 — Project foundation
+- [x] Establish project premise and creative direction.
+- [x] Create initial vision, GDD, and development principles.
+- [x] Establish initial technology direction.
 
----
+## Phase 1 — Documentation baseline
+- [x] Define first prototype scope and exclusions.
+- [x] Document architecture, stack, performance, and save principles.
+- [x] Create gameplay and narrative system frameworks.
+- [x] Establish world-lore templates and canon labels.
+- [ ] Complete cross-document consistency review and approve remaining open decisions.
 
-### Pre-Alpha v0.0.1: Project Overview
-<badge color="success">Completed</badge>
+## Phase 2 — Project scaffolding
+- [ ] Create Vite and TypeScript project.
+- [ ] Add development, build, preview, typecheck, and test scripts.
+- [ ] Establish source directories and module boundaries.
+- [ ] Create application entry point and Canvas surface.
+- [ ] Verify clean startup and production build.
 
-- [x] Create project vision.
-- [x] Write the initial GDD.
-- [x] Establish development principles.
+## Phase 3 — First playable loop
+- [ ] Implement fixed-step game loop.
+- [ ] Add keyboard input and top-down movement.
+- [ ] Add camera tracking and coordinate conversion.
+- [ ] Create a small test map and collision.
+- [ ] Add one interaction and minimal HUD.
+- [ ] Add day/night presentation and local save/load.
 
-### Pre-Alpha v0.0.2: World & Lore
-- [ ] Create the world's history.
-- [ ] Develop the outbreak.
-- [ ] Establish countries and regions.
-- [ ] Create factions and organizations.
-- [ ] Develop the political landscape.
+## Phase 4 — Validation
+- [ ] Run functional and regression tests.
+- [ ] Verify save/load and invalid-save handling.
+- [ ] Test Chrome and another modern browser.
+- [ ] Measure performance on development hardware.
+- [ ] Fix blockers and document known limitations.
 
-### Pre-Alpha v0.0.3: Gameplay Systems
-- [ ] Design survival mechanics.
-- [ ] Design combat and infected AI.
-- [ ] Plan inventory and crafting.
-- [ ] Design NPCs and relationships.
-- [ ] Plan weather and temperature systems.
+## Phase 5 — Post-prototype review
+- [ ] Evaluate the core loop and technical foundation.
+- [ ] Review architecture and measured performance.
+- [ ] Prioritize the next small vertical slice.
+- [ ] Reassess survival, interaction, and simple entity systems.
 
-### Pre-Alpha v0.0.4: Story & Characters
-- [ ] Develop the main storyline.
-- [ ] Create important characters.
-- [ ] Plan major story choices.
-- [ ] Develop different story branches.
+Long-term world simulation, advanced NPC autonomy, faction systems, full campaign, endings, extensive crafting, and possible desktop adaptation remain future objectives. Revisit their order after prototype evidence exists.
 
-### Pre-Alpha v0.0.5: Technical Setup
-- [ ] Set up the browser game.
-- [ ] Establish the project structure.
-- [ ] Create the rendering system.
-- [ ] Plan saving and loading.
-
-### Pre-Alpha v0.0.6: Development Planning
-- [ ] Organize development tasks.
-- [ ] Set up testing and bug tracking.
-- [ ] Plan upcoming milestones.
-
-### Pre-Alpha v0.0.7: First Prototype
-- [ ] Add player movement.
-- [ ] Create the first map.
-- [ ] Add basic infected AI.
-- [ ] Add basic survival mechanics.
-
-### Pre-Alpha v0.0.8: Core Gameplay
-- [ ] Add inventory.
-- [ ] Add combat.
-- [ ] Add NPC interactions.
-- [ ] Add weather and temperature.
-- [ ] Add basic crafting and resources.
-
-### Pre-Alpha v0.0.9: Testing
-- [ ] Fix major bugs.
-- [ ] Improve performance.
-- [ ] Polish controls and UI.
-- [ ] Test the main gameplay systems.
-- [ ] Prepare the alpha build.
-
-### Alpha v0.1.0: First Alpha
-- [ ] Release the first playable browser version.
-- [ ] Include the first playable region.
-- [ ] Make the core survival systems playable.
-- [ ] Add basic NPC interactions.
-- [ ] Collect feedback and plan future updates.
-
----
-
-*ULTIMA AETAS is under early development. Everything is subject to change.*
+Do not mark tasks complete until acceptance criteria are met and the result exists in the repository.

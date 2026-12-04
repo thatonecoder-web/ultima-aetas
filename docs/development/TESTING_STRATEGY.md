@@ -1,81 +1,39 @@
 # Testing Strategy
+**Status:** Baseline for the first browser prototype.
 
-**Version:** 0.1  
-**Status:** Under Development
+## Test layers
+- **Unit:** Pure functions and isolated game rules.
+- **Integration:** Input, movement, collision, and persistence working together.
+- **Manual:** Browser behaviour, controls, interface clarity, and visual defects.
+- **Regression:** Previously fixed bugs and previously working features.
+- **Performance:** Repeatable scenarios with recorded conditions.
+- **Playtesting:** Structured feedback about comprehension and experience.
 
-## 1. Purpose
+## Initial priorities
+1. Coordinate conversion and movement calculations.
+2. Input state and focus handling.
+3. Collision boundaries.
+4. Simulation timing and pause/resume.
+5. Save serialization, validation, and loading.
+6. HUD state consistency.
+7. Build and type-check reliability.
 
-Make sure the game works properly, find bugs, and improve the gameplay experience.
+## Bug report
+Record title, build or commit, browser and environment, severity, reproduction steps, expected result, actual result, frequency, evidence, and workaround.
 
-## 2. What We Test
+Severity: Critical (data loss or blocker), High (core feature unusable), Medium (significant defect), Low (minor non-blocking issue).
 
-- Player movement and combat.
-- Inventory and crafting.
-- Infected behaviour.
-- NPC interactions.
-- Weather and temperature.
-- Saving and loading.
-- Performance and browser compatibility.
+## Definition of done
+Acceptance criteria are met, relevant automated tests pass, manual checks are recorded where needed, no known critical regression remains, and documentation is updated.
 
-## 3. Types of Testing
+## Validation checklist
+- [ ] Run automated tests.
+- [ ] Run TypeScript type checking.
+- [ ] Run production build.
+- [ ] Manually test changed features.
+- [ ] Check relevant regressions.
+- [ ] Verify save compatibility after data-format changes.
+- [ ] Review console errors and warnings.
+- [ ] Update documentation and changelog.
 
-- **Manual Testing:** Playing the game and checking features yourself.
-- **Automated Testing:** Using code to check if systems work.
-- **Playtesting:** Getting other people to play the game and share their feedback.
-- **Performance Testing:** Checking how smoothly the game runs.
-- **Bug Testing:** Finding and fixing problems.
-
-## 4. Playtesting
-
-During playtests, we want to find out:
-
-- Is the game fun?
-- Are the controls easy to understand?
-- Are the survival mechanics enjoyable?
-- Are there any confusing features?
-- Is the game too easy or difficult?
-- Did anything break during gameplay?
-
-Playtesters should be encouraged to give honest feedback.
-
-## 5. Bug Reports
-
-When a bug is found, record:
-
-- What happened?
-- Where did it happen?
-- How can it be reproduced?
-- What should have happened?
-- How serious is it?
-
-## 6. Bug Priorities
-
-- **Critical:** Crashes, broken saves, or game-breaking bugs.
-- **High:** Major features not working.
-- **Medium:** Noticeable gameplay issues.
-- **Low:** Small visual or minor bugs.
-
-## 7. Before an Update
-
-- [ ] Test new features.
-- [ ] Fix major bugs.
-- [ ] Check older features still work.
-- [ ] Test saving and loading.
-- [ ] Check performance.
-- [ ] Run playtests when needed.
-
-## 8. Before Alpha v0.1.0
-
-- [ ] Test the main gameplay.
-- [ ] Test survival mechanics.
-- [ ] Test combat and infected AI.
-- [ ] Test NPC interactions.
-- [ ] Test inventory and crafting.
-- [ ] Test weather and temperature.
-- [ ] Test saving and loading.
-- [ ] Run external playtests.
-- [ ] Fix major bugs.
-
----
-
-*ULTIMA AETAS is under early development. All systems and procedures are subject to change.*
+Do not weaken or delete tests merely to make a build pass. If expected behaviour changes, update tests with an explanation.
