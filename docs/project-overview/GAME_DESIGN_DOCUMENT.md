@@ -756,151 +756,160 @@ The player should be able to save and suspend their campaign without being force
 
 # 16. Progression and Character Development
 
-**Status:** To be developed.
+**Status:** Design framework; detailed progression rules remain open.
 
-This section will define character progression, professional development, skills, experience, qualifications, and opportunities.
+Progression should support multiple approaches to the world rather than requiring one optimal character build.
 
-Progression should support multiple approaches to the world.
+The player may develop through practical experience, employment, relationships, organizational involvement, and personal decisions. The exact skill categories, advancement rates, qualifications, and progression interface require separate design and playtesting.
 
-The player should be able to develop their character through employment, practical experience, relationships, organizational involvement, and personal decisions.
+### 16.1 Design Principles
+
+- Progression should reflect actions and experiences that make sense in the setting.
+- Opportunities should emerge from the world and the player's circumstances.
+- Avoid making every activity depend on a numerical level.
+- Communicate meaningful changes clearly.
+- Preserve viable alternative approaches instead of forcing one build.
+
+### 16.2 Open Decisions
+
+Skill taxonomy, experience rules, respecialization, professional qualifications, and long-term progression balance remain undecided. Do not implement assumed values as canon.
 
 ---
 
 # 17. User Interface
 
-**Status:** To be developed.
+**Status:** Initial principles established; detailed layouts pending.
 
-The initial interface will be designed for a top-down browser-based game.
+The interface must support a top-down browser game while keeping the world visually readable.
 
-This section will define:
+Planned interface areas include the main HUD, player condition, inventory, interaction prompts, maps, mission information, dialogue, settings, and accessibility controls.
 
-- Main HUD.
-- Inventory interface.
-- Character status.
-- Interaction prompts.
-- Maps and navigation.
-- Mission tracking.
-- Dialogue interfaces.
-- Settings and accessibility.
+### 17.1 Design Principles
+
+- Show information when it is relevant; avoid permanently covering the play area.
+- Use consistent labels, icons, and interaction patterns.
+- Provide readable text and sufficient contrast.
+- Do not rely on colour alone to communicate important state.
+- Support keyboard navigation for menus and controls where practical.
+- Keep interface state separate from authoritative game state.
+
+### 17.2 Prototype Interface
+
+The first prototype requires only a minimal HUD, a contextual interaction prompt, and basic feedback for the current test scene. Full inventory, map, dialogue, and mission interfaces are later work.
 
 ---
 
 # 18. Audio and Atmosphere
 
-**Status:** To be developed.
+**Status:** Creative direction established; implementation specification pending.
 
-Audio and atmosphere should reinforce the game's world, emotional storytelling, environmental conditions, and horror.
+Audio should reinforce the environment, emotional storytelling, and atmosphere without overwhelming player awareness.
 
-This section will define music, ambient audio, environmental sound, character dialogue, and sound feedback.
+Potential audio categories include music, ambient environments, interface feedback, and character dialogue. The exact sound palette and implementation approach remain open.
+
+### 18.1 Design Principles
+
+- Use silence and restrained sound where they support pacing.
+- Keep important feedback distinguishable from background ambience.
+- Avoid repetitive or unnecessarily intrusive audio.
+- Provide volume controls and options to reduce or disable audio.
+- Use only original, licensed, or otherwise authorized audio assets.
+
+### 18.2 Prototype Scope
+
+The first prototype does not require a finished soundtrack or dialogue system. Temporary or silent presentation is acceptable while core gameplay is validated.
 
 ---
 
 # 19. Saving and Loading
 
-**Status:** Partially established.
+**Status:** Design established; implementation pending.
 
-The game will support persistent single-player saves.
+The game must support persistent single-player saves and suspension without offline world progression.
 
-Saving and loading should preserve:
+The full game is intended to preserve relevant player state, inventory, relationships, mission progress, faction and settlement conditions, world simulation state, and campaign decisions.
 
-- Player state.
-- Inventory and equipment.
-- Character relationships.
-- Mission progress.
-- Faction conditions.
-- Settlement conditions.
-- World simulation state.
-- Relevant campaign decisions.
+### 19.1 Save Integrity
 
-The save system should support suspension and resumption without offline world progression.
+Save data must be versioned and validated before loading. Invalid data must not silently replace a valid save. Changes to the save schema require a migration or a safe rejection path.
+
+### 19.2 Prototype Scope
+
+The first browser prototype stores only the state required to resume its test scene. Browser-local storage is device-local and must not be represented as cloud backup.
+
+See [Save System](../technical_architecture/SAVE_SYSTEM.md) for the initial data contract.
 
 ---
 
 # 20. Technical Architecture and Performance Requirements
 
-**Status:** Partially established.
+**Status:** Initial direction established; implementation subject to prototype validation.
 
 ### 20.1 Initial Platform
 
-The initial development target is a single-player browser game.
-
-The game should be playable in Google Chrome and compatible modern browsers.
+The first target is a single-player browser game, with Google Chrome as the primary development test browser and compatibility with other modern browsers evaluated during validation.
 
 ### 20.2 Initial Technology Direction
 
-Proposed technology:
-
-- TypeScript.
-- HTML5 Canvas.
-- CSS.
-- Vite.
-
-Final technical decisions remain subject to prototype testing.
+- TypeScript for application and game logic.
+- HTML5 Canvas 2D for world rendering.
+- CSS for interface presentation.
+- Vite for development and production builds.
+- npm for package and script management.
 
 ### 20.3 Performance
 
-The browser game should run efficiently on ordinary computers.
-
-The project should prioritize:
-
-- Efficient rendering.
-- Modular systems.
-- Controlled simulation workloads.
-- Appropriate asset optimization.
-- Scalable world simulation.
-- Efficient NPC and infected updates.
+Priorities include responsive input, efficient rendering, bounded simulation workloads, appropriate asset handling, and scalable update strategies. Numerical targets should be established from measured prototype performance rather than guessed in advance.
 
 ### 20.4 Architecture
 
-The game should separate core gameplay logic from rendering and platform-specific functionality.
+Core gameplay logic should remain separate from rendering and browser-specific presentation. Input, simulation, rendering, interface, content, and persistence should have clear boundaries.
 
-This will help preserve the possibility of future adaptation to a desktop platform.
+See [Technical Architecture](../technical_architecture/ARCHITECTURE.md), [Technology Stack](../technical_architecture/TECH_STACK.md), and [Performance Guidelines](../technical_architecture/PERFORMANCE.md).
 
 ### 20.5 Future Desktop Adaptation
 
-Following the initial alpha, the project may evaluate adapting the game into a first-person desktop experience.
-
-This depends on the success of the alpha, technical feasibility, and the direction of future development.
-
-Desktop packaging and distribution are outside the initial development scope.
+Following the initial browser milestones, the project may evaluate a standalone first-person desktop adaptation. This is a long-term possibility, not a current implementation commitment. It depends on prototype results, feasibility, and future project direction.
 
 ### 20.6 Multiplayer
 
-Multiplayer is outside the initial development scope.
-
-Any future multiplayer direction will be considered separately.
+Multiplayer is outside the initial development scope. Any future direction requires a separate design and technical evaluation.
 
 ---
 
 # 21. Alpha Scope and Development Priorities
 
-**Status:** To be developed.
+**Status:** High-level alpha direction established; the first prototype is a smaller milestone.
 
-The initial alpha should establish the foundational gameplay experience before the project expands into its larger world and narrative ambitions.
+The first playable browser prototype is intentionally narrower than the eventual alpha. Its purpose is to validate the application foundation, movement, world interaction, and persistence before major systems are added.
 
-Potential alpha priorities include:
+### 21.1 First Prototype
 
-- Functional top-down player movement.
-- Basic world exploration.
-- Environmental interaction.
-- Initial survival mechanics.
-- Basic inventory functionality.
-- Infected perception and behaviour.
-- Basic NPC interactions.
-- Save and load functionality.
-- Browser performance and stability.
+The first prototype is defined in [Prototype Scope](PROTOTYPE_SCOPE.md). Its required outcomes are:
 
-The alpha should prioritize a functional, playable experience over attempting to implement every planned feature simultaneously.
+- Browser startup and Canvas rendering.
+- Top-down movement and camera tracking.
+- A bounded test map with collision.
+- One environmental interaction.
+- Minimal HUD feedback.
+- Basic day/night presentation.
+- Local save and load of supported state.
+- Repeatable automated and manual validation.
+
+### 21.2 Broader Alpha Direction
+
+A later alpha may expand into a playable region and introduce selected survival, inventory, infected, NPC, and narrative systems. Their exact order and breadth must be decided after the first prototype is evaluated.
+
+### 21.3 Scope Discipline
+
+The alpha should prioritize a coherent, playable experience over the number of features. Advanced simulation, the full campaign, large-scale faction autonomy, and future platform adaptations must not become prerequisites for proving the initial browser game.
 
 ---
 
 # Document Maintenance
 
-This document represents the current working design direction of ULTIMA AETAS.
+This document records the high-level design direction of ULTIMA AETAS. Detailed specifications belong in the linked gameplay, narrative, worldbuilding, and technical documents.
 
-Individual systems will be expanded in their respective documentation files as development progresses.
+Use explicit status labels to distinguish established direction from provisional concepts and open questions. If documents conflict, record and resolve the conflict rather than silently choosing a version.
 
-Where detailed specifications are required, the relevant gameplay, narrative, worldbuilding, and technical documentation should take precedence over this high-level overview.
-
-All proposed features remain subject to revision during development.
-
+All proposed features remain subject to revision as the project is tested and developed.
