@@ -24,25 +24,30 @@ Milestones are completed through verifiable repository changes and working demon
 The documentation is ready to guide the first browser prototype. This does not mean all long-term lore, campaign details, or advanced mechanics are finalized. Those open design decisions remain explicitly documented for later work.
 
 ## 003 — Browser Project Scaffold
-**Status:** Not started
+**Status:** Scaffold committed; local validation pending
 
-### Deliverables
-- Vite and TypeScript project.
-- Working development and production commands.
-- Canvas application entry point.
-- Type checking and automated test scripts.
-- Initial source structure.
+### Delivered in repository
+- Vite and TypeScript project configuration.
+- Development, build, preview, typecheck, and test scripts.
+- Initial source structure and module boundaries.
+- Canvas application entry point and renderer.
+- Keyboard input and fixed-step simulation loop.
+- Initial player movement and unit tests.
+- Local development and VS Code setup instructions.
 
-### Completion gate
-A clean install can start the development server, pass type checking and tests, and produce a production build.
+### Remaining validation
+- [ ] Install dependencies from a clean checkout.
+- [ ] Run type checking and automated tests.
+- [ ] Produce a production build.
+- [ ] Open the browser prototype and verify keyboard movement.
 
 ## 004 — First Playable Loop
 **Status:** Not started
 
 ### Deliverables
-- Player placeholder and movement.
-- Camera and test map.
-- Collision and one interaction.
+- Bounded test map and collision.
+- Camera and world-coordinate model beyond the current centred-player grid presentation.
+- One environmental interaction.
 - Minimal HUD and day/night presentation.
 - Local save/load.
 
