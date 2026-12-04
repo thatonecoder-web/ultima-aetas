@@ -2,6 +2,12 @@
 Tracks repository changes, not unimplemented design intentions.
 
 ## Unreleased
+### Prototype scaffold
+- Added Vite and TypeScript application configuration.
+- Added Canvas rendering, keyboard input, player movement, and a fixed-step game loop.
+- Added initial unit tests and local development instructions.
+- Local dependency installation, automated checks, and browser verification remain pending.
+
 ### Documentation
 - Defined the first browser prototype scope and acceptance criteria.
 - Added architecture, technology, performance, world simulation, and save guidance.
