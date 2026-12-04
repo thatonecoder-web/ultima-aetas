@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111714" />
+    <meta name="description" content="ULTIMA AETAS — a world after the collapse." />
+    <title>ULTIMA AETAS</title>
+  </head>
+  <body>
+    <main id="app" aria-label="ULTIMA AETAS game">
+      <header class="topbar">
+        <a class="wordmark" href="/" aria-label="ULTIMA AETAS home">ULTIMA AETAS</a>
+        <span class="build-label">PROTOTYPE 0.1.0</span>
+      </header>
+      <section class="game-shell" aria-label="Game viewport">
+        <canvas id="game-canvas" aria-label="Game world. Use WASD or arrow keys to move.">
+          Your browser does not support the HTML canvas element.
+        </canvas>
+        <div class="hud" aria-live="polite">
+          <span class="hud-label">STATUS</span>
+          <span id="status-text">INITIALIZING</span>
+        </div>
+      </section>
+      <footer class="controls-hint">MOVE <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> OR <kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd></footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
