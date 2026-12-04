@@ -12,7 +12,7 @@
 - [x] Document architecture, stack, performance, and save principles.
 - [x] Create gameplay and narrative system frameworks.
 - [x] Establish world-lore templates and canon labels.
-- [ ] Complete cross-document consistency review and approve remaining open decisions.
+- [x] Complete cross-document consistency review and label remaining open decisions.
 
 ## Phase 2 — Project scaffolding
 - [ ] Create Vite and TypeScript project.
