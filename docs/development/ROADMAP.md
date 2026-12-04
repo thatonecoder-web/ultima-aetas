@@ -15,11 +15,11 @@
 - [x] Complete cross-document consistency review and label remaining open decisions.
 
 ## Phase 2 — Project scaffolding
-- [ ] Create Vite and TypeScript project.
-- [ ] Add development, build, preview, typecheck, and test scripts.
-- [ ] Establish source directories and module boundaries.
-- [ ] Create application entry point and Canvas surface.
-- [ ] Verify clean startup and production build.
+- [x] Add Vite and TypeScript project configuration.
+- [x] Add development, build, preview, typecheck, and test scripts.
+- [x] Establish initial source directories and module boundaries.
+- [x] Create application entry point and Canvas surface.
+- [ ] Verify clean install, startup, type checking, tests, and production build.
 
 ## Phase 3 — First playable loop
 - [ ] Implement fixed-step game loop.
